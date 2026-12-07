@@ -21,8 +21,8 @@
     "icon.svg",
     "README.md"
   ],
-  "dependencies": {
-    "@deepseek-ai/dsh-tools": "0.2.1-rc.3"
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.2.1-rc.3"
   },
   "dsh": {
     "bundle": {
