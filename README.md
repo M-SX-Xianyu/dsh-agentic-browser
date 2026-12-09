@@ -2,6 +2,8 @@
 
 > DSH 右侧栏的 **Agent 浏览器**面板：接近原生内置浏览器的体验，但由 Agent 直接驱动——22 个 `dsh_agentic_browser_*` 工具、可见的鼠标光标动画、跨会话后台打开、批量操作一次完成。
 
+[![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/m-sx-xianyu/dsh-agentic-browser)
+
 ![Agent 浏览器面板截图](docs/panel-screenshot.png)
 
 ## 安装
